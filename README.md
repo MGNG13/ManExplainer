@@ -1,8 +1,8 @@
-# 🚀 ManExplainer - Tu asistente de terminal con IA
+# 🚀 ManExplainer - Your AI-powered terminal assistant
 
 ![ManExplainer Demo](manexplainer.png)
 
-## Ejemplos reales
+## Real examples
 **1.**
 ![ManExplainer Preview 1](1.png)
 
@@ -10,93 +10,93 @@
 ![ManExplainer Preview 2](2.png)
 
 
-> ***ManExplainer** es tu asistente técnico 🤖 que combina la potencia de los manuales Linux (`man`) con la inteligencia artificial de Gemini para darte explicaciones claras y precisas en tiempo real ⚡*
+> ***ManExplainer** is your technical assistant 🤖 that combines the power of Linux manuals (`man`) with Gemini's artificial intelligence to give you clear, accurate explanations in real time ⚡*
 
-## 🌟 Características principales
-- 📖 **Integración perfecta** con manuales de Linux (`man`)
-- 🤖 **Explicaciones inteligentes** mediante Gemini AI
-- ⚡ **Ejecución directa** de comandos complejos
-- 🔄 **Reintentos automáticos** (3 intentos)
-- ⏱️ **Timeout configurable** (30 segundos)
-- 📊 **Renderizado Markdown** en consola
-- 🎨 **Interfaz colorida** con rich.console
+## 🌟 Key features
+- 📖 **Seamless integration** with Linux manuals (`man`)
+- 🤖 **Smart explanations** powered by Gemini AI
+- ⚡ **Direct execution** of complex commands
+- 🔄 **Automatic retries** (3 attempts)
+- ⏱️ **Configurable timeout** (30 seconds)
+- 📊 **Markdown rendering** in the console
+- 🎨 **Colorful interface** with rich.console
 
-## 📋 Requisitos del sistema
-- Python 3.10+ (Recomendado 3.11+)
-- Cuenta de [Google Gemini](https://aistudio.google.com/)
-- Permisos de `sudo` para instalación global
-- Dependencias: `rich`, `google-genai`
+## 📋 System requirements
+- Python 3.10+ (3.11+ recommended)
+- A [Google Gemini](https://aistudio.google.com/) account
+- `sudo` permissions for global installation
+- Dependencies: `rich`, `google-genai`
 
-## ⚙️ Configuración inicial
-1. Obtén tu API Key de [Google AI Studio](https://aistudio.google.com/)
-2. Edita `manexplainer.py`:
+## ⚙️ Initial setup
+1. Get your API key from [Google AI Studio](https://aistudio.google.com/)
+2. Edit `manexplainer.py`:
 ```python
-api_key = "YOUR_GEMINI_API_KEY"  # 🔑 Línea 83
+api_key = "YOUR_GEMINI_API_KEY"  # 🔑 Line 83
 ```
-3. *Guarda los cambios*
+3. *Save your changes*
 
-## 🛠️ Instalación paso a paso
+## 🛠️ Step-by-step installation
 
 ```bash
-# 1️⃣ Clonar repositorio
+# 1️⃣ Clone the repository
 git clone https://github.com/MGNG13/manexplainer.git
 cd manexplainer
 
-# 2️⃣ Instalar dependencias
+# 2️⃣ Install dependencies
 pip install -r requirements.txt
 
-# 3️⃣ Instalar como comando global (requiere sudo)
+# 3️⃣ Install as a global command (requires sudo)
 python3 manexplainer.py install
 ```
 
-## 🚀 Modos de uso básico
+## 🚀 Basic usage
 
 ```bash
-# Formato básico
-manexplainer --command [COMANDO] --query [PREGUNTA]
+# Basic format
+manexplainer --command [COMMAND] --query [QUESTION]
 
-# Usando comillas para múltiples argumentos
-manexplainer --command "comando -con -argumentos" --query "tu pregunta?"
+# Use quotes for multiple arguments
+manexplainer --command "command -with -arguments" --query "your question?"
 ```
 
-### 💡 Ejemplos prácticos
+### 💡 Practical examples
 
 ```bash
-# 1️⃣ Consulta sobre comando básico
-manexplainer --command ls --query "Cómo listar archivos ocultos?"
+# 1️⃣ Question about a basic command
+manexplainer --command ls --query "How do I list hidden files?"
 
-# 2️⃣ Análisis de salida de comando
-manexplainer --command "ls -l /tmp" --query "¿Qué significa el cuarto campo numérico?"
+# 2️⃣ Analyzing a command's output
+manexplainer --command "ls -l /tmp" --query "What does the fourth numeric field mean?"
 
-# 3️⃣ Comando complejo con múltiples flags
-manexplainer --command "grep -rnw '/var/log' -e 'error'" --query "Explica cada parámetro usado"
+# 3️⃣ Complex command with multiple flags
+manexplainer --command "grep -rnw '/var/log' -e 'error'" --query "Explain each parameter used"
 
-# 4️⃣ Consulta avanzada sobre permisos
-manexplainer --command chmod --query "Cómo configuro permisos 755 recursivamente?"
+# 4️⃣ Advanced question about permissions
+manexplainer --command chmod --query "How do I set 755 permissions recursively?"
 ```
 
-## 🎥 Demo en video
-[📹 Ver demostración completa](manexplainer.mkv) *(Haz clic para ver el video)*
+## 🎥 Video demo
+[📹 Watch the full demo](manexplainer.mkv) *(Click to watch the video)*
 
-## 🚨 Solución de problemas
+## 🚨 Troubleshooting
 
-### 🔧 Error durante instalación
+### 🔧 Installation errors
 ```bash
-# Si fallan los permisos:
+# If permissions fail:
 chmod +x manexplainer.py
 sudo python3 manexplainer.py install
 ```
 
-### 🌐 Problemas de conexión API
-- Verifica tu conexión a Internet
-- Revisa tu cuota en [Google AI Studio](https://aistudio.google.com/)
-- Confirma que la API Key sea correcta
+### 🌐 API connection issues
+- Check your Internet connection
+- Review your quota in [Google AI Studio](https://aistudio.google.com/)
+- Make sure your API key is correct
 
-### 🐍 Errores de Python
-- Actualiza pip: `python3 -m pip install --upgrade pip`
-- Reinstala dependencias: `pip install -r requirements.txt --force-reinstall`
+### 🐍 Python errors
+- Upgrade pip: `python3 -m pip install --upgrade pip`
+- Reinstall dependencies: `pip install -r requirements.txt --force-reinstall`
 
-## 📜 Licencia
-📄 MIT License - Ver [LICENSE](LICENSE) para detalles completos
+## 📜 License
+📄 MIT License - See [LICENSE](LICENSE) for full details
 
-> **💡 Nota importante:** La calidad de las respuestas depende del modelo Gemini y de cómo formules tu pregunta. ¡Sé específico para mejores resultados! 🎯
+> **💡 Important note:** Response quality depends on the Gemini model and on how you phrase your question. Be specific for better results! 🎯
